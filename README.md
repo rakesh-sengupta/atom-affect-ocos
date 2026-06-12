@@ -1,24 +1,18 @@
-Numerical cognition is a cornerstone of human intelligence, yet the
-mechanisms by which emotional state modulates number perception remain
-unspecified. Walsh's (2003) \emph{A Theory of Magnitude} (ATOM) proposes
-that time, space, and number share a common parietal substrate in the
-Intraparietal Sulcus (IPS), but the theory does not address the role of
-affect. We address this gap using the On-Centre Off-Surround (OCOS)
-recurrent neural network model of numerosity perception and compare three
-hypothetical pathways through which the amygdala-to-IPS projection could
-modulate number sense: (A) arousal scales lateral inhibition $\beta$ and
-valence scales gain $g$ (ATOM-extended); (B) affect scales self-excitation
-$\alpha$ only, with $\beta$ fixed (neuromodulatory); and (C) affect
-delivers a transient input salience shock (orienting-response). We evaluate
-all three against five psychophysical constraints drawn from the numerosity
-literature across 90,000 Monte Carlo simulation runs. Architecture~A
-satisfies 4.9/5.0 constraints and is the only model in which the
-subitizing/estimation boundary shift is specifically beta-mediated. High-
-arousal affective conditions produce significant overestimation for $N \geq
-5$ (Threat: $t = +15.70$, $p < .001$; Excitement: $t = +11.34$, $p <
-.001$), while low-arousal negative affect produces underestimation (Boredom:
-$t = -17.27$, $p < .001$). The model generates falsifiable predictions for
-an empirical companion study and a clinical simulation of mathematical
-anxiety as chronically elevated~$\beta$. These findings contribute to the
-emerging intersection of affective computing, computational neuroscience,
-and cognitive technology.
+A Theory of Magnitude (ATOM) holds that time, space and number share
+a parietal substrate, but offers no account of how affect shapes magnitude.
+Existing computational treatments of affect modulate a single quantity---a
+gain or a normalization pool---reducing affect to one dimension. We propose
+that affect, organised along two dimensions (valence, arousal), maps onto the
+two intrinsic controls of a competitive recurrent network: lateral competition
+and excitatory drive. In the On-Centre Off-Surround (OCOS) model of numerosity,
+a shunting network in Grossberg's sense, we argue that \emph{arousal} maps onto
+lateral inhibition $\beta$ (competition) and \emph{valence} onto gain $g$
+(drive). Grossberg's analysis already tied arousal to the network's quenching
+threshold; we show this threshold takes the closed form
+$\beta_c=(\alpha-1/g)/(n-1)$, a collapse boundary beyond which the population
+coding numerosity $n$ de-latches (simulation MAE $0.010$, $R^2=0.96$). The
+account predicts a large-$N$-selective threshold quenching rather than a graded
+bias, and an arousal main effect rather than a valence crossover; the quenching
+signature is unique to the competition routing, rendering the mapping
+identifiable. We position the account against single-gain models and derive a
+cross-domain prediction.
